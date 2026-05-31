@@ -1,4 +1,4 @@
-# LEXI — Word Finder Legal requirements
+# LEXI — Word Finder Legal Requirements
 
 ## Privacy Policy
 Effective Date: 31 May 2026
